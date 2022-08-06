@@ -3,6 +3,9 @@
   - [Chocolatey](https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey)
     - [Instalando o Chocolatey](https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey#instalando-o-chocolatey)
     - [Instalando o Chocolatey GUI](https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey#instalando-o-chocolatey-gui)
+  - Visual Studio Code
+    - [Dependências](https://github.com/inkasadev/osib-frontend-pt/wiki/Visual-Studio-Code#depend%C3%AAncias)
+    - [Instalando o VS Code](https://github.com/inkasadev/osib-frontend-pt/wiki/Visual-Studio-Code#instalando-o-vs-code)
 - Folhas de dicas (cheatsheets)
 - Checklists
 - Workflows
