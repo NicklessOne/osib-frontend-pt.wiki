@@ -3,3 +3,6 @@
   - [Chocolatey](https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey)
     - [Instalando o Chocolatey](https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey#instalando-o-chocolatey)
     - [Instalando o Chocolatey GUI](https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey#instalando-o-chocolatey-gui)
+- Folhas de dicas (cheatsheets)
+- Checklists
+- Workflows
