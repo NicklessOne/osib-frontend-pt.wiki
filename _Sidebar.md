@@ -1,5 +1,5 @@
 - [**Home**]()
 - **Ferramentas**
   - [Chocolatey](https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey)
-    - [Instalando o Chocolatey] (https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey#instalando-o-chocolatey)
-    - [Instalando o Chocolatey GUI] (https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey#instalando-o-chocolatey-gui)
+    - [Instalando o Chocolatey](https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey#instalando-o-chocolatey)
+    - [Instalando o Chocolatey GUI](https://github.com/inkasadev/osib-frontend-pt/wiki/Chocolatey#instalando-o-chocolatey-gui)
